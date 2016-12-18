@@ -11,16 +11,14 @@ https://www.zhihu.com/question/27495264 根据自己的需要下载
 ### 2）快捷键学习
 由于sketch一些工具不是太直接，或者靠点击不是太效率，记住一些常用的快捷键是很有必要的。当然，不嫌麻烦的话也可以自定义快捷，改回跟PS一样的快捷键。
 
-常用快捷键：http://www.ui.cn/detail/17479.html
-自定义快捷键：http://www.zcool.com.cn/article/ZNDA5ODI0.html
+* 常用快捷键：http://www.ui.cn/detail/17479.html
+* 自定义快捷键：http://www.zcool.com.cn/article/ZNDA5ODI0.html
 
 ### 3）一些基本的软件知识学习
-教程1：https://zhuanlan.zhihu.com/p/21359496 （一些技巧，插件介绍）
-教程2：
-https://maimai.cn/article/detail?fid=77633319&from=single_feed&share_user=http%253A%252F%252Fi9.taou.com%252Fmaimai%252Fp%252F2074%252F2965_90_b2usF19sYi8xzi-a160 
-（一些技巧学习）
-教程3：http://www.ui.cn/detail/157249.html  （sketch工作前可以提高效率的准备工作）
-教程4：http://www.ui.cn/detail/31273.html （学习资料汇总贴）
+* 教程1：https://zhuanlan.zhihu.com/p/21359496 （一些技巧，插件介绍）
+* 教程2： https://maimai.cn/article/detail?fid=77633319&from=single_feed&share_user=http%253A%252F%252Fi9.taou.com%252Fmaimai%252Fp%252F2074%252F2965_90_b2usF19sYi8xzi-a160 （一些技巧学习）
+* 教程3：http://www.ui.cn/detail/157249.html  （sketch工作前可以提高效率的准备工作）
+* 教程4：http://www.ui.cn/detail/31273.html （学习资料汇总贴）
 
 ## 三、新建文件
 ### 1、sketch新建画布默认尺寸比平时PS新建的尺寸小？
@@ -42,16 +40,16 @@ https://www.zhihu.com/question/26534333 （问题资料）
 
 https://www.zhihu.com/question/49339932  （问题资料）
 ### 4、Sketch 使用时，如何在选中对象或者对象组时，在画板内用鼠标拖动对象，而不会误点到上层的对象？
-1）左侧选中一个或多个编组，右侧检查器中取消勾选“Click-through when selecting”
-2）当元素很小，不好选择时，可以按住command键，鼠标拖动框选来选择元素。
+* 1）左侧选中一个或多个编组，右侧检查器中取消勾选“Click-through when selecting”
+* 2）当元素很小，不好选择时，可以按住command键，鼠标拖动框选来选择元素。
 
 ### 5、使用UI设计工具Sketch如何解决色彩管理、矢量图形绘制等具体问题？
-1）色彩管理：
+ * 1）色彩管理：
 Sketch导入图片和导出图片，色彩会发生变化。
 探索了很久，解决了导入问题。但导出图片，比如预览图，仍然会变色。
 解决方案：将图片转成eps格式再导入就不会变色了。但是在一般界面设计时，这个问题可以忽略。
 
-2）矢量图绘制
+* 2）矢量图绘制
 个人觉得，复杂一些的矢量绘制，建议在AI里绘制好复制到Sketch。
 一些简单的图形，可以直接在sketch里进行绘制。
 
@@ -91,13 +89,13 @@ https://www.zhihu.com/question/36318532
 
 https://zhuanlan.zhihu.com/p/21813824
 ### 3、用sketch切图时，导出的png会自动去掉透明区域，怎样保留透明区域的空间？ 
-1） 建立切片区域Slice，并且和需要导出的内容放到一个组里面
+* 1） 建立切片区域Slice，并且和需要导出的内容放到一个组里面
  
-2）勾选仅导出组内容
- 
-3）确认和去掉画布背景颜色选项中的Include Export，很多时候带底色，就是因为你默认选上了导出的时候带上了背景色( Include Export )
- 
-4）设置好尺寸然后导出就好啦。
+* 2）勾选仅导出组内容
+  
+* 3）确认和去掉画布背景颜色选项中的Include Export，很多时候带底色，就是因为你默认选上了导出的时候带上了背景色( Include Export )
+
+* 4）设置好尺寸然后导出就好啦。
 
 ### 4、sketch 导出图片模糊不清，不知道如何解决？ 
 在右下角设置正确的到出尺寸。
